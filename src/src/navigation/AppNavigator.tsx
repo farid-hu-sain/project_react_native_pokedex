@@ -18,7 +18,8 @@ export const AppNavigator: React.FC = () => {
         <Stack.Screen
           name="PokemonList"
           component={PokemonListScreen}
-          options={{ title: 'Pokédex' }}
+          options={{ title: 'Pokédex', headerShown:false }}
+
         />
         <Stack.Screen
           name="PokemonDetail"
